@@ -131,8 +131,8 @@ footer .contato span{color:#E8CFCC}
 .ct-form p:not(.eyebrow){font-size:17px;line-height:1.7;color:var(--texto)}
 
 @media (max-width:860px){
-  .hero{min-height:0;display:block;background-size:cover;background-position:30% center}
-  .hero::before{content:"";display:block;height:72vw;max-height:520px}
+  .hero{min-height:0;display:block;background-size:100% auto;background-position:center top;background-repeat:no-repeat;background-color:var(--blush)}
+  .hero::before{content:"";display:block;height:66.7vw}
   .hero .caixa{margin:0;max-width:none;border-radius:0;box-shadow:none;background:var(--blush);padding:36px 24px}
   .wrap{padding:0 22px}
   .secao{padding:72px 0}
